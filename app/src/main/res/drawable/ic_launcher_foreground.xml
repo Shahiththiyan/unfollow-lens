@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Magnifying lens circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,49m-17,0a17,17 0,1 1,34 0a17,17 0,1 1,-34 0"
+        android:strokeWidth="5.5"
+        android:strokeColor="#FF7597" />
+    <!-- Person silhouette inside lens -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49,42a4.5,4.5 0,1 0,0.01 0zM41,56c0,-4.2 3.6,-6.8 8,-6.8s8,2.6 8,6.8v1.5h-16z" />
+    <!-- Lens handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M61.5,61.5L73,73"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFB74D" />
+</vector>
