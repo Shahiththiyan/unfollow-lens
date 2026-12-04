@@ -6,6 +6,18 @@
 
 ---
 
+## 📥 Download
+
+**[⬇️ Download the latest APK](https://github.com/Shahiththiyan/unfollow-lens/releases/latest)** (Android 8.0+)
+
+1. Open the link on your Android phone and download `UnfollowLens-v*.apk`.
+2. Tap the file and allow **Install unknown apps** when prompted.
+3. Follow the in-app 6-step guide to export your Instagram data, then pick the downloaded `.zip`.
+
+> This build is signed with a development key, so Play Protect may show a warning—tap **Install anyway**.
+
+---
+
 ## ✨ Features
 
 - **Direct `.zip` Import (`OpenDocument`):** Pick the original Instagram export `.zip` straight from your `Downloads` folder—no manual unzipping needed.
