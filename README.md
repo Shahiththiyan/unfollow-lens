@@ -14,7 +14,7 @@
 2. Tap the file and allow **Install unknown apps** when prompted.
 3. Follow the in-app 6-step guide to export your Instagram data, then pick the downloaded `.zip`.
 
-> This build is signed with a development key, so Play Protect may show a warning—tap **Install anyway**.
+> The APK is signed with the project's own release key. Because it's installed from outside the Play Store, Android may ask you to allow **Install unknown apps** and Play Protect may offer to scan it—this is normal for sideloaded apps.
 
 ---
 
@@ -56,9 +56,21 @@
 # 2. Build debug APK
 .\gradlew.bat assembleDebug
 
-# 3. Build smooth non-debuggable release-speed APK (signed with local debug key)
+# 3. Build release APK
+#    Signed with your own key if keystore.properties exists (see below), otherwise the debug key
 .\gradlew.bat assembleRelease
 
 # 4. Install onto a connected Android device via ADB
 adb install -r app\build\outputs\apk\release\app-release.apk
+```
+
+### Release signing
+
+Create a `keystore.properties` file in the project root (it's gitignored—never commit it or your `.jks`):
+
+```properties
+storeFile=C:\\path\\to\\your-release.jks
+storePassword=your-store-password
+keyAlias=your-key-alias
+keyPassword=your-key-password
 ```
