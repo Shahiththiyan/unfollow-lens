@@ -51,40 +51,41 @@ private val beginnerSteps = listOf(
     GuideStep(
         number = 1,
         title = "Open Accounts Center in Instagram",
-        menuPath = "Profile → ☰ Menu (top right) → Accounts Center",
-        description = "Open the Instagram app, go to your profile page, tap the three lines (☰) in the top-right corner, and tap \"Accounts Center\" at the very top.",
+        menuPath = "Profile → ☰ Menu → Accounts Center",
+        description = "Open Instagram, tap your Profile (bottom right), tap the ☰ menu (top right) to open Settings and activity, then tap \"Accounts Center\" at the top.",
+        tip = "Can't find it? Type \"Export\" in the Search bar at the top of Settings and activity!",
         showOpenInstagramButton = true
     ),
     GuideStep(
         number = 2,
-        title = "Start an Export to Your Phone",
-        menuPath = "Your information and permissions → Export your information",
-        description = "Tap \"Export your information\" (on some phones it says \"Download your information\") → tap \"Create export\" → choose your Instagram profile → tap \"Export to device\"."
+        title = "Create an Export to Your Device",
+        menuPath = "Your information and permissions → Export your information → Create export",
+        description = "Tap \"Your information and permissions\" → \"Export your information\" (some accounts say \"Download your information\") → tap \"Create export\" → choose your Instagram profile → tap \"Export to device\"."
     ),
     GuideStep(
         number = 3,
         title = "Select ONLY \"Followers and following\"",
-        menuPath = "Customize information → Clear all → Followers and following",
-        description = "Tap \"Customize information\", tap \"Clear all\" at the top so everything is unchecked, then scroll to Connections, check ONLY \"Followers and following\", and tap Save.",
-        tip = "Why? Skipping photos & messages makes Instagram finish in ~5 minutes instead of hours!"
+        menuPath = "Customize information → Clear all → Followers and following → Save",
+        description = "On the Confirm your export screen, tap \"Customize information\" (or \"Some of your information\"), tap \"Clear all\" at the top, scroll to Connections, check ONLY \"Followers and following\", and tap Save.",
+        tip = "Skipping photos, reels, and messages shrinks wait time from hours to ~5–15 minutes!"
     ),
     GuideStep(
         number = 4,
         title = "Set Date Range to \"All time\"",
-        menuPath = "Date range → All time → Save",
-        description = "Tap \"Date range\" and select \"All time\" (important: do NOT leave it on \"Last year\", or older followers will be missing!). For Format, either JSON or HTML works automatically."
+        menuPath = "Date range → All time → Save  •  Format → JSON or HTML",
+        description = "Tap \"Date range\", pick \"All time\", and tap Save (do NOT leave it on \"Last year\" or older followers will be missing). For Format, both JSON (recommended) and HTML work automatically."
     ),
     GuideStep(
         number = 5,
         title = "Start Export & Download the .zip",
-        menuPath = "Start export → Wait ~5–15 mins → Download",
-        description = "Tap \"Start export\". Instagram will send you a notification/email in 5–15 minutes when ready. Return to that same Instagram screen and tap \"Download\"—it saves a .zip file in your Downloads folder."
+        menuPath = "Start export → Enter password → Download (within 4 days)",
+        description = "Tap \"Start export\" and enter your Instagram password if asked. When Instagram notifies/emails you (~5–15 mins), return to Export your information, tap \"Download\", and the .zip saves to your Downloads folder."
     ),
     GuideStep(
         number = 6,
-        title = "Select the .zip File Here (Don't Unzip!)",
-        menuPath = null,
-        description = "Do NOT extract or open the .zip file. Come back to UnfollowLens, tap \"Select Downloaded .zip File\", open your phone's Downloads folder, and tap the instagram-...zip file."
+        title = "Pick the .zip File Here (Don't Unzip!)",
+        menuPath = "Select Downloaded .zip File → Downloads → instagram-....zip",
+        description = "Do NOT extract or open the .zip file. Come back to UnfollowLens, tap \"Select Downloaded .zip File\", open your phone's Downloads folder, and tap the downloaded .zip file."
     )
 )
 
