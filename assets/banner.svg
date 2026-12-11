@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="UnfollowLens Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="55%" stop-color="#171429"/>
+      <stop offset="100%" stop-color="#291026"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7597"/>
+      <stop offset="100%" stop-color="#FFB74D"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#131926" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#D81B60" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D81B60" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="340" rx="24" fill="url(#bgGrad)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#glow1)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="338" rx="23" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- App Icon Badge -->
+  <g transform="translate(88, 92)">
+    <rect width="156" height="156" rx="36" fill="#1E1B2E" stroke="url(#accentGrad)" stroke-width="3"/>
+    <!-- Lens Circle -->
+    <circle cx="71" cy="71" r="32" fill="none" stroke="#FF7597" stroke-width="10"/>
+    <!-- Person Silhouette -->
+    <circle cx="71" cy="60" r="8.5" fill="#FFFFFF"/>
+    <path d="M56,85 C56,77 62.5,72.5 71,72.5 C79.5,72.5 86,77 86,85 L86,88 L56,88 Z" fill="#FFFFFF"/>
+    <!-- Lens Handle -->
+    <line x1="94" y1="94" x2="117" y2="117" stroke="#FFB74D" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <g transform="translate(284, 118)">
+    <text x="0" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#F8FAFC" letter-spacing="-1">
+      UnfollowLens
+    </text>
+    <text x="2" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#CBD5E1">
+      100% Offline Instagram Follower &amp; Unfollower Analyzer for Android
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="212" height="38" rx="19" fill="#042F2E" stroke="#14B8A6" stroke-width="1.2"/>
+      <text x="106" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#5EEAD4">Zero Internet Permission</text>
+
+      <rect x="226" y="0" width="196" height="38" rx="19" fill="#312E81" stroke="#818CF8" stroke-width="1.2"/>
+      <text x="324" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#E0E7FF">JSON + HTML .zip</text>
+
+      <rect x="436" y="0" width="206" height="38" rx="19" fill="#4A001E" stroke="#F472B6" stroke-width="1.2"/>
+      <text x="539" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#FFD9E2">Kotlin &amp; Compose M3</text>
+    </g>
+  </g>
+
+  <!-- Decorative Mini Dashboard Card on Right -->
+  <g transform="translate(990, 74)">
+    <rect width="214" height="192" rx="20" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="16" y="16" width="182" height="62" rx="12" fill="#6B0F35"/>
+    <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#FFD9E2">NOT FOLLOWING BACK</text>
+    <text x="28" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">142</text>
+
+    <rect x="16" y="90" width="86" height="44" rx="10" fill="#1E293B"/>
+    <text x="59" y="108" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#94A3B8">FOLLOWING</text>
+    <text x="59" y="126" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">864</text>
+
+    <rect x="112" y="90" width="86" height="44" rx="10" fill="#1E293B"/>
+    <text x="155" y="108" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10" fill="#94A3B8">FOLLOWERS</text>
+    <text x="155" y="126" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">910</text>
+
+    <rect x="16" y="144" width="182" height="32" rx="10" fill="#115E59"/>
+    <text x="107" y="164" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="700" fill="#CCFBF1">✓ Snapshot Diffs Ready</text>
+  </g>
+</svg>
